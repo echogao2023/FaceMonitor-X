@@ -1,0 +1,6 @@
+{
+  "name": "Face Monitor X",
+  "description": "A remote videophotoplethysmography (rPPG) and AI-guided biometric analyzer that calculates heart rate, SpO2, stress levels, and Traditional Chinese Medicine (TCM) facial constitutions from a face video or camera stream.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
